@@ -1,4 +1,4 @@
-class RqreQuestionnaire < ActiveRecord::Base
+class RqreQuestionnaire < ApplicationRecord
   include Redmine::SafeAttributes
   belongs_to :project, optional: true
   has_many :rqre_questions, dependent: :destroy

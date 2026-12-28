@@ -1,4 +1,4 @@
-class RqreVote < ActiveRecord::Base
+class RqreVote < ApplicationRecord
   include Redmine::SafeAttributes
   belongs_to :rqre_question, dependent: :destroy
 
